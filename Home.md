@@ -4,7 +4,7 @@ I am graduate student at Northeastern University, majoring in computer science.
 
 The purpose of this repository is to submit my work for the Web Development course CS5610. 
 
-## Resources:
+## Quick Links:
 
 [Heroku](https://bhadada-himtanaya-webdev.herokuapp.com/)
 
