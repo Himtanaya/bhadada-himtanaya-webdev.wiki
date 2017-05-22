@@ -16,4 +16,9 @@ ShareMusic will feature three user types: Admin, Musicians, Listeners. The UI ad
 1. Musicians: Musicians can post their own music on the application. They will be able to create their own playlist and share it with the other users. 
 2. Listeners: Listeners will be able to search for music and listen to other users playlists. Listeners can also follow other users.
 
+### Data Model
+1. User to User: A user may follow any number of other users. Each user will be able to view the followers and the people that the user follows. 
+3. One to Many: A user can  post any number of music videos and these videos can be viewed by any number of users. A user can also add these videos to their favorites list. 
+4. Many to Many: A user can have many playlists and each playlist can used by other users. A User may have many Favorites, and Favorite may have many Users. 
+
 
