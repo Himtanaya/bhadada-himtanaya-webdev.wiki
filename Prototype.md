@@ -1,5 +1,5 @@
 ### User to User Relation 
-A user can share the track they liked by sending a message to the user they want to share it with.
+##### A user can share the track they liked by sending a message to the user they want to share it with.
 Steps to share a track:
 1. Search for the track you want to share.
 2. Click on the track to go to the detailed page.
@@ -7,7 +7,7 @@ Steps to share a track:
 4. Search for the user using their first and last name with whom you want to share the track.
 
 ### User to Domain Relation
-A user can like a track which will get added to the users favorite's list.
+##### A user can like a track which will get added to the users favorite's list.
 Steps to like a track:
 1. Search for the track.
 2. Click on the track, to go to the details page.
