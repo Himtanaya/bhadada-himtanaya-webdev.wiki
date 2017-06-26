@@ -57,4 +57,4 @@ Users can add any number of songs to your favorite's list, by liking the song. S
 ## Admin functionalities 
 An admin can perform the CRUD operations by following these steps:
 1. Login using the admin account.
-2. Admin can then add new users, delete existing users or update a user. 
+2. Admin can then delete existing users or update a user. 
